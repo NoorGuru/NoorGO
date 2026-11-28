@@ -363,49 +363,6 @@ a {
 }
 
 /* Compact 3-Metric Proof Strip inside Hero */
-.hero-proof {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin: 0.78rem 0 0;
-  padding: 0.55rem 0 0.05rem;
-  border-top: 1px solid rgba(247, 243, 234, 0.14);
-}
-
-.hero-proof__item {
-  display: flex;
-  flex-direction: column-reverse;
-  padding-inline: 0.45rem;
-}
-
-.hero-proof__item:first-child {
-  padding-left: 0;
-}
-
-.hero-proof__item:last-child {
-  padding-right: 0;
-}
-
-.hero-proof__item + .hero-proof__item {
-  border-left: 1px solid rgba(247, 243, 234, 0.12);
-}
-
-.hero-proof__val {
-  margin: 0;
-  font-family: var(--display);
-  font-size: 0.94rem;
-  font-weight: 600;
-  line-height: 1.18;
-  color: #fffdf8;
-  font-variant-numeric: tabular-nums;
-}
-
-.hero-proof__label {
-  margin-top: 0.12rem;
-  font-size: 0.68rem;
-  line-height: 1.2;
-  color: rgba(247, 243, 234, 0.68);
-}
-
 /* Flagship bynoor.io Editorial Portal Card */
 .hero-site-card {
   display: block;
